@@ -1,50 +1,170 @@
-# Welcome to your Expo app 👋
+# 🚀 RideOut
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A real-time group ride coordination mobile app built using React Native (Expo) and Firebase.
 
-## Get started
+RideOut enables users to create ride groups, coordinate trips, and track rides together with a focus on safety and simplicity.
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+## 📱 Features
 
-2. Start the app
+### 🔐 Authentication
 
-   ```bash
-   npx expo start
-   ```
+- Phone number login with OTP verification
+- Persistent login using Firebase Auth
 
-In the output, you'll find options to open the app in a
+### 👤 User Profile
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- Edit personal details (name, DOB, avatar)
+- Emergency contact information
+- Medical info (blood group, allergies, medications)
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+### 👥 Group System
 
-## Get a fresh project
+- Create ride groups
+- Join via invite code
+- Add members manually or via contacts
+- Group lobby with participants list
 
-When you're ready, run:
+### 🏠 Home Screen
 
-```bash
-npm run reset-project
+- Displays user groups
+- Shows active/upcoming rides (planned)
+- Empty state with quick actions:
+  - Join group
+  - Create group
+  - Start instant ride
+
+### 🗺️ Ride System (In Progress)
+
+- Create instant rides
+- Map integration with live location
+- Stops (fuel, food, break)
+- SOS emergency alert system
+
+### 🎨 UI/UX
+
+- Premium bottom sheet interactions
+- Smooth animations (Reanimated)
+- Clean, modern card-based design
+
+---
+
+## 🧠 Tech Stack
+
+- **Frontend:** React Native (Expo)
+- **Navigation:** React Navigation (Stack)
+- **Backend:** Firebase
+  - Authentication (Phone OTP)
+  - Firestore (Database)
+  - Storage (Images)
+  - Realtime DB (Live tracking)
+
+- **Animations:** React Native Reanimated
+
+---
+
+## 📁 Project Structure
+
+```
+Src/
+├── components/
+├── constants/
+├── navigation/
+├── screens/
+│   ├── Auth/
+│   ├── Group/
+│   ├── Home/
+│   ├── Ride/
+│   └── Profile/
+└── services/
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## ⚙️ Installation & Setup
 
-To learn more about developing your project with Expo, look at the following resources:
+### 1. Clone the repository
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```
+git clone https://github.com/AdithyaSW/RideOut.git
+cd rideout-app
+```
 
-## Join the community
+### 2. Install dependencies
 
-Join our community of developers creating universal apps.
+```
+npm install
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+### 3. Start the app
+
+```
+npx expo start
+```
+
+---
+
+## 🔑 Environment Variables
+
+Create a `.env` file in the root:
+
+```
+GOOGLE_MAPS_API_KEY=your_google_maps_api_key
+```
+
+---
+
+## 🔥 Firebase Setup
+
+1. Create a Firebase project
+2. Enable:
+   - Authentication (Phone)
+   - Firestore
+   - Storage
+
+3. Replace config in:
+
+```
+Src/services/firebase.ts
+```
+
+---
+
+## 🚧 Upcoming Features
+
+- Google Places Autocomplete
+- Route drawing with ETA
+- Ride sharing via link (deep linking)
+- Push notifications
+- Role-based group system (Admin/Captain)
+- Profile avatars across app
+- Real-time ride sync improvements
+
+---
+
+## 🧪 Current Status
+
+- Auth system: ✅ Complete
+- Group system: ✅ Complete
+- Profile system: ✅ Complete
+- Home UI: ✅ Stable
+- Ride system: 🚧 In progress
+
+---
+
+## 🤝 Contributing
+
+Contributions, suggestions, and improvements are welcome.
+
+---
+
+## 📌 Author
+
+**Adithya S Walvekar**
+
+---
+
+## 📄 License
+
+This project is for educational and personal use.
